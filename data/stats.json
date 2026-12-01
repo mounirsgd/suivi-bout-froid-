@@ -1,8 +1,8 @@
 {
- "derniere_maj": "2026-11-30T23:10:11",
+ "derniere_maj": "2026-12-01T11:56:56",
  "periode_target": {
   "debut": "2026-06-01",
-  "fin": "2026-11-30"
+  "fin": "2026-12-01"
  },
  "metriques": {
   "T0": "Temps vide de ligne",
@@ -31,7 +31,7 @@
   "T1": {
    "221": 125,
    "233": 121,
-   "235": 128,
+   "235": 129,
    "224": 117,
    "232": 145,
    "222": 125,
@@ -58,8 +58,8 @@
     "retenues": 8
    },
    "235": {
-    "total": 9,
-    "retenues": 4
+    "total": 10,
+    "retenues": 5
    },
    "232": {
     "total": 6,
@@ -88,8 +88,8 @@
     "retenues": 10
    },
    "235": {
-    "total": 13,
-    "retenues": 6
+    "total": 14,
+    "retenues": 7
    },
    "224": {
     "total": 23,
@@ -2325,6 +2325,25 @@
     {
      "tache": "T1 : Duree pre-reglage",
      "texte": "Manque de personnel | Matériel NOK | Témoins NOK | Teinte témoin nok, vérin SGD nok"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "ligne": "235",
+   "metrique": "T0",
+   "duree_min": 30,
+   "details": []
+  },
+  {
+   "date": "2026-12-01",
+   "ligne": "235",
+   "metrique": "T1",
+   "duree_min": 190,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel | Intervention maintenance | Changement carte automate"
     }
    ]
   }
@@ -6724,6 +6743,41 @@
    "ligne": "233",
    "tache": "Arrivee deux sections controlables",
    "cause": "50% Tombés",
+   "type": "libre"
+  },
+  {
+   "date": "2026-11-30",
+   "ligne": "233",
+   "tache": "Premier lot sorti",
+   "cause": "Lots bloqué E94 (attente libération Qualité)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-11-30",
+   "ligne": "235",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués E91 (attente contrôle labo)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-01",
+   "ligne": "235",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-01",
+   "ligne": "235",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Intervention maintenance",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-01",
+   "ligne": "235",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Changement carte automate",
    "type": "libre"
   }
  ]
