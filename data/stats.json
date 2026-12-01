@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-01T11:56:56",
+ "derniere_maj": "2026-12-01T19:20:32",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-01"
@@ -2343,7 +2343,7 @@
    "details": [
     {
      "tache": "T1 : Duree pre-reglage",
-     "texte": "Manque de personnel | Intervention maintenance | Changement carte automate"
+     "texte": "Manque de personnel | Intervention maintenance | Changement carte automate, pas de contrôles calibrage"
     }
    ]
   }
@@ -6777,7 +6777,7 @@
    "date": "2026-12-01",
    "ligne": "235",
    "tache": "T1 : Duree pre-reglage",
-   "cause": "Changement carte automate",
+   "cause": "Changement carte automate, pas de contrôles calibrage",
    "type": "libre"
   }
  ]
