@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-02T07:37:19",
+ "derniere_maj": "2026-12-02T18:18:53",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-02"
@@ -24,15 +24,15 @@
    "233": 33,
    "235": 31,
    "232": 73,
-   "224": 40,
+   "224": 39,
    "221": 30,
    "236": 40
   },
   "T1": {
    "221": 125,
-   "233": 121,
+   "233": 120,
    "235": 129,
-   "224": 117,
+   "224": 118,
    "232": 145,
    "222": 125,
    "236": 118
@@ -54,7 +54,7 @@
     "retenues": 6
    },
    "233": {
-    "total": 16,
+    "total": 17,
     "retenues": 8
    },
    "235": {
@@ -66,11 +66,11 @@
     "retenues": 3
    },
    "224": {
-    "total": 15,
-    "retenues": 7
+    "total": 16,
+    "retenues": 8
    },
    "221": {
-    "total": 1,
+    "total": 2,
     "retenues": 1
    },
    "236": {
@@ -84,16 +84,16 @@
     "retenues": 2
    },
    "233": {
-    "total": 21,
-    "retenues": 10
+    "total": 22,
+    "retenues": 11
    },
    "235": {
     "total": 14,
     "retenues": 7
    },
    "224": {
-    "total": 23,
-    "retenues": 11
+    "total": 24,
+    "retenues": 12
    },
    "232": {
     "total": 7,
@@ -2344,6 +2344,56 @@
     {
      "tache": "T1 : Duree pre-reglage",
      "texte": "Manque de personnel | Intervention maintenance | Changement carte automate, pas de contrôles calibrage"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "221",
+   "metrique": "T0",
+   "duree_min": 85,
+   "details": [
+    {
+     "tache": "T0 : Nettoyage de ligne",
+     "texte": "Nettoyage convoyeurs lignes + verre jaune résiduel par équipe E (redémarrage ligne)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "224",
+   "metrique": "T0",
+   "duree_min": 30,
+   "details": []
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "224",
+   "metrique": "T1",
+   "duree_min": 125,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Réglages M.4 + Symplex"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "233",
+   "metrique": "T0",
+   "duree_min": 55,
+   "details": []
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "233",
+   "metrique": "T1",
+   "duree_min": 110,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel"
     }
    ]
   }
@@ -6799,6 +6849,27 @@
    "ligne": "235",
    "tache": "Validation de deux lots commercialisables",
    "cause": "Lots bloqués E93 (attente PDS)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "221",
+   "tache": "Aligneur vide",
+   "cause": "Pas de fabrication descendante / Redémarrage ligne 221",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "221",
+   "tache": "T0 : Nettoyage de ligne",
+   "cause": "Nettoyage convoyeurs lignes + verre jaune résiduel par équipe E (redémarrage ligne)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "224",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Réglages M.4 + Symplex",
    "type": "libre"
   },
   {
