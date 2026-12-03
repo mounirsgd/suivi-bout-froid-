@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-03T04:52:59",
+ "derniere_maj": "2026-12-03T12:19:59",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-03"
@@ -6867,9 +6867,65 @@
   },
   {
    "date": "2026-12-02",
+   "ligne": "221",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "221",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Reprise des réglages anticipé la veille",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "221",
+   "tache": "Arrivee de toutes sections",
+   "cause": "Tombées sur arche",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "221",
+   "tache": "Arrivee de toutes sections",
+   "cause": "Panne Brin droit",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "221",
+   "tache": "Montee en regime",
+   "cause": "Cadence non atteinte",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "221",
+   "tache": "Montee en regime",
+   "cause": "Fabrication difficile, panne brin droit, arrêt total 16h",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "221",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués M51 (à retrier) pas de motif explicite SAP",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-02",
    "ligne": "224",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Réglages M.4 + Symplex",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "224",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués E94 (attente libération Qualité)",
    "type": "libre"
   },
   {
@@ -6878,6 +6934,20 @@
    "tache": "T1 : Duree pre-reglage",
    "cause": "Manque de personnel",
    "type": "motif"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "233",
+   "tache": "Montee en regime",
+   "cause": "Gestion de 2 démarrage (5 brins + fab difficile L221)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-02",
+   "ligne": "233",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués E93 (attente PDS)",
+   "type": "libre"
   }
  ]
 }
