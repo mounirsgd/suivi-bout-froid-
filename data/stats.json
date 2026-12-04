@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-04T05:52:55",
+ "derniere_maj": "2026-12-04T11:34:39",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-04"
@@ -20,8 +20,8 @@
  ],
  "targets": {
   "T0": {
-   "222": 34,
-   "233": 33,
+   "222": 35,
+   "233": 34,
    "235": 31,
    "232": 73,
    "224": 39,
@@ -32,7 +32,7 @@
    "221": 125,
    "233": 120,
    "235": 129,
-   "224": 118,
+   "224": 117,
    "232": 145,
    "222": 125,
    "236": 118
@@ -50,12 +50,12 @@
  "effectifs": {
   "T0": {
    "222": {
-    "total": 13,
-    "retenues": 6
+    "total": 14,
+    "retenues": 7
    },
    "233": {
-    "total": 17,
-    "retenues": 8
+    "total": 18,
+    "retenues": 9
    },
    "235": {
     "total": 10,
@@ -66,7 +66,7 @@
     "retenues": 3
    },
    "224": {
-    "total": 16,
+    "total": 17,
     "retenues": 8
    },
    "221": {
@@ -92,7 +92,7 @@
     "retenues": 7
    },
    "224": {
-    "total": 24,
+    "total": 25,
     "retenues": 12
    },
    "232": {
@@ -2396,6 +2396,39 @@
      "texte": "Manque de personnel"
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "ligne": "222",
+   "metrique": "T0",
+   "duree_min": 45,
+   "details": []
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "224",
+   "metrique": "T0",
+   "duree_min": 75,
+   "details": []
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "224",
+   "metrique": "T1",
+   "duree_min": 115,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "metrique": "T0",
+   "duree_min": 41,
+   "details": []
   }
  ],
  "causes": [
@@ -6947,6 +6980,34 @@
    "ligne": "233",
    "tache": "Validation de deux lots commercialisables",
    "cause": "Lots bloqués E93 (attente PDS)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-03",
+   "ligne": "222",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "5*8 = Reprise Multi + Mcal + activation HELIOS",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "224",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Écran figé + erreur Multi Centre",
    "type": "libre"
   }
  ]
