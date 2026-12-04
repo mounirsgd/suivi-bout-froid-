@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-04T11:34:39",
+ "derniere_maj": "2026-12-04T18:47:46",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-04"
@@ -7008,6 +7008,13 @@
    "ligne": "233",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Écran figé + erreur Multi Centre",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "tache": "Top qualite",
+   "cause": "À confirmer avec TQ",
    "type": "libre"
   }
  ]
