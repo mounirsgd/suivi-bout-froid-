@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-07T11:35:48",
+ "derniere_maj": "2026-12-07T16:54:25",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-07"
@@ -7123,6 +7123,13 @@
    "ligne": "221",
    "tache": "Arrivee de toutes sections",
    "cause": "Pas d'arrivée 2 section",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-07",
+   "ligne": "221",
+   "tache": "Montee en regime",
+   "cause": "Panne Robot câble de com, Panne calcin, COG extracteur desserré",
    "type": "libre"
   }
  ]
