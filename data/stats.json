@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-07T04:21:28",
+ "derniere_maj": "2026-12-07T11:35:48",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-07"
@@ -42,7 +42,7 @@
    "233": 192,
    "222": 355,
    "235": 466,
-   "224": 166,
+   "224": 230,
    "221": 297,
    "236": 234
   }
@@ -80,7 +80,7 @@
   },
   "T1": {
    "221": {
-    "total": 4,
+    "total": 5,
     "retenues": 2
    },
    "233": {
@@ -114,7 +114,7 @@
     "retenues": 2
    },
    "233": {
-    "total": 6,
+    "total": 7,
     "retenues": 3
    },
    "222": {
@@ -126,8 +126,8 @@
     "retenues": 1
    },
    "224": {
-    "total": 3,
-    "retenues": 1
+    "total": 4,
+    "retenues": 2
    },
    "221": {
     "total": 1,
@@ -2425,10 +2425,62 @@
   },
   {
    "date": "2026-12-04",
+   "ligne": "224",
+   "metrique": "T2",
+   "duree_min": 327,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel"
+    },
+    {
+     "tache": "Validation de deux lots commercialisables",
+     "texte": "Lot 1: 15h29 commercialisable lot 4 palettes\nLot 2: 17h02 commercialisable lot 4 palettes"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
    "ligne": "233",
    "metrique": "T0",
    "duree_min": 41,
    "details": []
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "metrique": "T2",
+   "duree_min": 241,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel | Écran figé + erreur Multi Centre"
+    },
+    {
+     "tache": "Top qualite",
+     "texte": "À confirmer avec TQ"
+    },
+    {
+     "tache": "Premier lot sorti",
+     "texte": "Lot bloqué | Moule de bague et témoin planéité non éjecté"
+    },
+    {
+     "tache": "Validation de deux lots commercialisables",
+     "texte": "Lot bloqué | Moule de bague et témoin planéité non éjecté\nLot 12: 22h33 ok\nLot 13: 23h13 ok"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "ligne": "221",
+   "metrique": "T1",
+   "duree_min": 135,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel | Matériel NOK | Panne symplex gauche décalage tracking(vis pointeaux codeur), cellule sécurité éjection débranché"
+    }
+   ]
   }
  ],
  "causes": [
@@ -6998,6 +7050,13 @@
   },
   {
    "date": "2026-12-04",
+   "ligne": "224",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lot 1: 15h29 commercialisable lot 4 palettes\nLot 2: 17h02 commercialisable lot 4 palettes",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-04",
    "ligne": "233",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Manque de personnel",
@@ -7015,6 +7074,55 @@
    "ligne": "233",
    "tache": "Top qualite",
    "cause": "À confirmer avec TQ",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "tache": "Premier lot sorti",
+   "cause": "Lot bloqué",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "tache": "Premier lot sorti",
+   "cause": "Moule de bague et témoin planéité non éjecté",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-04",
+   "ligne": "233",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Moule de bague et témoin planéité non éjecté\nLot 12: 22h33 ok\nLot 13: 23h13 ok",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-07",
+   "ligne": "221",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-07",
+   "ligne": "221",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Matériel NOK",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-07",
+   "ligne": "221",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Panne symplex gauche décalage tracking(vis pointeaux codeur), cellule sécurité éjection débranché",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-07",
+   "ligne": "221",
+   "tache": "Arrivee de toutes sections",
+   "cause": "Pas d'arrivée 2 section",
    "type": "libre"
   }
  ]
