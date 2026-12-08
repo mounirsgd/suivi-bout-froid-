@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-08T08:20:07",
+ "derniere_maj": "2026-12-08T13:15:16",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-08"
@@ -33,7 +33,7 @@
    "233": 120,
    "235": 129,
    "224": 117,
-   "232": 145,
+   "232": 146,
    "222": 125,
    "236": 118
   },
@@ -96,8 +96,8 @@
     "retenues": 12
    },
    "232": {
-    "total": 7,
-    "retenues": 3
+    "total": 8,
+    "retenues": 4
    },
    "222": {
     "total": 13,
@@ -2488,6 +2488,18 @@
    "metrique": "T0",
    "duree_min": 50,
    "details": []
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "metrique": "T1",
+   "duree_min": 150,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel | Matériel NOK | Témoins NOK | Nettoyage (débris verre) | Manque feuille réglage SGD,"
+    }
+   ]
   }
  ],
  "causes": [
