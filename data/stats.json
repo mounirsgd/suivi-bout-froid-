@@ -1,8 +1,8 @@
 {
- "derniere_maj": "2026-12-07T23:38:49",
+ "derniere_maj": "2026-12-08T08:20:07",
  "periode_target": {
   "debut": "2026-06-01",
-  "fin": "2026-12-07"
+  "fin": "2026-12-08"
  },
  "metriques": {
   "T0": "Temps vide de ligne",
@@ -23,7 +23,7 @@
    "222": 35,
    "233": 34,
    "235": 31,
-   "232": 73,
+   "232": 60,
    "224": 39,
    "221": 30,
    "236": 40
@@ -62,7 +62,7 @@
     "retenues": 5
    },
    "232": {
-    "total": 6,
+    "total": 7,
     "retenues": 3
    },
    "224": {
@@ -2481,6 +2481,13 @@
      "texte": "Manque de personnel | Matériel NOK | Panne symplex gauche décalage tracking(vis pointeaux codeur), cellule sécurité éjection débranché"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "metrique": "T0",
+   "duree_min": 50,
+   "details": []
   }
  ],
  "causes": [
@@ -7130,6 +7137,41 @@
    "ligne": "221",
    "tache": "Montee en regime",
    "cause": "Panne Robot câble de com, Panne calcin, COG extracteur desserré",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Matériel NOK",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Témoins NOK",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Nettoyage (débris verre)",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-08",
+   "ligne": "232",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque feuille réglage SGD,",
    "type": "libre"
   }
  ]
