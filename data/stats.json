@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-10T11:22:17",
+ "derniere_maj": "2026-12-10T16:53:28",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-10"
@@ -7314,6 +7314,13 @@
    "ligne": "224",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Connecteur câble capteur porte sgd P15 HS,",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-09",
+   "ligne": "224",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués M82 (plusieurs moules avec fonds enverrés)",
    "type": "libre"
   },
   {
