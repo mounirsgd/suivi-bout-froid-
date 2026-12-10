@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-10T00:38:54",
+ "derniere_maj": "2026-12-10T11:22:17",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-10"
@@ -54,7 +54,7 @@
     "retenues": 7
    },
    "233": {
-    "total": 18,
+    "total": 19,
     "retenues": 9
    },
    "235": {
@@ -84,7 +84,7 @@
     "retenues": 2
    },
    "233": {
-    "total": 22,
+    "total": 23,
     "retenues": 11
    },
    "235": {
@@ -2553,6 +2553,25 @@
     {
      "tache": "T1 : Duree pre-reglage",
      "texte": "Manque de personnel | Connecteur câble capteur porte sgd P15 HS,"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "233",
+   "metrique": "T0",
+   "duree_min": 50,
+   "details": []
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "233",
+   "metrique": "T1",
+   "duree_min": 170,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel"
     }
    ]
   }
@@ -7296,6 +7315,13 @@
    "tache": "T1 : Duree pre-reglage",
    "cause": "Connecteur câble capteur porte sgd P15 HS,",
    "type": "libre"
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
   }
  ]
 }
