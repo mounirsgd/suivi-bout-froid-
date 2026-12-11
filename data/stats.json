@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-11T12:08:30",
+ "derniere_maj": "2026-12-11T18:13:06",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-11"
@@ -39,7 +39,7 @@
   },
   "T2": {
    "232": 290,
-   "233": 192,
+   "233": 204,
    "222": 355,
    "235": 466,
    "224": 230,
@@ -114,8 +114,8 @@
     "retenues": 2
    },
    "233": {
-    "total": 7,
-    "retenues": 3
+    "total": 8,
+    "retenues": 4
    },
    "222": {
     "total": 2,
@@ -2572,6 +2572,22 @@
     {
      "tache": "T1 : Duree pre-reglage",
      "texte": "Manque de personnel"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "233",
+   "metrique": "T2",
+   "duree_min": 446,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel"
+    },
+    {
+     "tache": "Premier lot sorti",
+     "texte": "Lot bloqué | M55 (flacons couchés dans les packs)"
     }
    ]
   },
@@ -7351,10 +7367,38 @@
   },
   {
    "date": "2026-12-10",
+   "ligne": "222",
+   "tache": "Premier lot sorti",
+   "cause": "Lot bloqué",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "222",
+   "tache": "Premier lot sorti",
+   "cause": "M82 (glaçures sous bagus N° 14;42)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-10",
    "ligne": "233",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Manque de personnel",
    "type": "motif"
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "233",
+   "tache": "Premier lot sorti",
+   "cause": "Lot bloqué",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-10",
+   "ligne": "233",
+   "tache": "Premier lot sorti",
+   "cause": "M55 (flacons couchés dans les packs)",
+   "type": "libre"
   },
   {
    "date": "2026-12-11",
