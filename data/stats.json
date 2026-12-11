@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-11T03:04:34",
+ "derniere_maj": "2026-12-11T12:08:30",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-11"
@@ -29,7 +29,7 @@
    "236": 40
   },
   "T1": {
-   "221": 125,
+   "221": 117,
    "233": 120,
    "235": 129,
    "224": 117,
@@ -58,7 +58,7 @@
     "retenues": 9
    },
    "235": {
-    "total": 10,
+    "total": 11,
     "retenues": 5
    },
    "232": {
@@ -70,7 +70,7 @@
     "retenues": 9
    },
    "221": {
-    "total": 2,
+    "total": 3,
     "retenues": 1
    },
    "236": {
@@ -80,8 +80,8 @@
   },
   "T1": {
    "221": {
-    "total": 5,
-    "retenues": 2
+    "total": 6,
+    "retenues": 3
    },
    "233": {
     "total": 23,
@@ -2574,6 +2574,32 @@
      "texte": "Manque de personnel"
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "metrique": "T0",
+   "duree_min": 30,
+   "details": []
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "metrique": "T1",
+   "duree_min": 100,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel | Matériel NOK | Mauvaise référence préparé, tambour sortie COD HS"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "235",
+   "metrique": "T0",
+   "duree_min": 40,
+   "details": []
   }
  ],
  "causes": [
@@ -7326,6 +7352,41 @@
   {
    "date": "2026-12-10",
    "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Matériel NOK",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Mauvaise référence préparé, tambour sortie COD HS",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "221",
+   "tache": "Montee en regime",
+   "cause": "Arrêt total environ 10 min",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-11",
+   "ligne": "235",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Manque de personnel",
    "type": "motif"
