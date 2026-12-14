@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-14T10:52:16",
+ "derniere_maj": "2026-12-14T17:28:28",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-14"
@@ -7487,6 +7487,13 @@
    "ligne": "233",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Pas de responsable de ligne",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-14",
+   "ligne": "233",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués E91 (attente contrôle labo)",
    "type": "libre"
   }
  ]
