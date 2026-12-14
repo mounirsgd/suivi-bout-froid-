@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-14T01:37:27",
+ "derniere_maj": "2026-12-14T10:52:16",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-14"
@@ -21,7 +21,7 @@
  "targets": {
   "T0": {
    "222": 35,
-   "233": 34,
+   "233": 35,
    "235": 31,
    "232": 60,
    "224": 38,
@@ -30,7 +30,7 @@
   },
   "T1": {
    "221": 117,
-   "233": 120,
+   "233": 121,
    "235": 129,
    "224": 117,
    "232": 146,
@@ -50,12 +50,12 @@
  "effectifs": {
   "T0": {
    "222": {
-    "total": 14,
+    "total": 15,
     "retenues": 7
    },
    "233": {
-    "total": 19,
-    "retenues": 9
+    "total": 20,
+    "retenues": 10
    },
    "235": {
     "total": 11,
@@ -84,8 +84,8 @@
     "retenues": 3
    },
    "233": {
-    "total": 23,
-    "retenues": 11
+    "total": 24,
+    "retenues": 12
    },
    "235": {
     "total": 14,
@@ -2616,6 +2616,32 @@
    "metrique": "T0",
    "duree_min": 40,
    "details": []
+  },
+  {
+   "date": "2026-12-14",
+   "ligne": "222",
+   "metrique": "T0",
+   "duree_min": 50,
+   "details": []
+  },
+  {
+   "date": "2026-12-14",
+   "ligne": "233",
+   "metrique": "T0",
+   "duree_min": 50,
+   "details": []
+  },
+  {
+   "date": "2026-12-14",
+   "ligne": "233",
+   "metrique": "T1",
+   "duree_min": 140,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel | Pas de responsable de ligne"
+    }
+   ]
   }
  ],
  "causes": [
@@ -7434,6 +7460,34 @@
    "tache": "T1 : Duree pre-reglage",
    "cause": "Manque de personnel",
    "type": "motif"
+  },
+  {
+   "date": "2026-12-14",
+   "ligne": "222",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-14",
+   "ligne": "222",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Pas de responsable de ligne",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-14",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-14",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Pas de responsable de ligne",
+   "type": "libre"
   }
  ]
 }
