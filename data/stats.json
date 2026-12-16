@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-16T04:40:15",
+ "derniere_maj": "2026-12-16T10:13:45",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-16"
@@ -21,7 +21,7 @@
  "targets": {
   "T0": {
    "222": 35,
-   "233": 35,
+   "233": 34,
    "235": 31,
    "232": 60,
    "224": 38,
@@ -30,7 +30,7 @@
   },
   "T1": {
    "221": 107,
-   "233": 121,
+   "233": 120,
    "235": 126,
    "224": 117,
    "232": 146,
@@ -54,7 +54,7 @@
     "retenues": 7
    },
    "233": {
-    "total": 20,
+    "total": 21,
     "retenues": 10
    },
    "235": {
@@ -84,7 +84,7 @@
     "retenues": 3
    },
    "233": {
-    "total": 24,
+    "total": 25,
     "retenues": 12
    },
    "235": {
@@ -118,7 +118,7 @@
     "retenues": 4
    },
    "222": {
-    "total": 2,
+    "total": 3,
     "retenues": 1
    },
    "235": {
@@ -2626,6 +2626,22 @@
   },
   {
    "date": "2026-12-14",
+   "ligne": "222",
+   "metrique": "T2",
+   "duree_min": 459,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel | Pas de responsable de ligne"
+    },
+    {
+     "tache": "Montee en regime",
+     "texte": "Pas de responsable de ligne"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
    "ligne": "233",
    "metrique": "T0",
    "duree_min": 50,
@@ -2671,6 +2687,25 @@
     {
      "tache": "T1 : Duree pre-reglage",
      "texte": "Manque de personnel"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "233",
+   "metrique": "T0",
+   "duree_min": 40,
+   "details": []
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "233",
+   "metrique": "T1",
+   "duree_min": 120,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Chariot film NOK | Nettoyage (débris verre) | Flacon sur plateau tunnel SGD G / Arrivée des films sur ligne a 10h25"
     }
    ]
   }
@@ -7578,6 +7613,20 @@
   },
   {
    "date": "2026-12-15",
+   "ligne": "221",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués M51 (numéro à retrier) et E94 (attente libération Qualité)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "224",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués M51 (numéro à retrier) et E94 (attente libération Qualité)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-15",
    "ligne": "235",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Manque de personnel",
@@ -7602,6 +7651,41 @@
    "ligne": "235",
    "tache": "Montee en regime",
    "cause": "brin MX4 non équilibré . MX4 D éjection en gl verticale à 16%",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "235",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués M51 (numéro à retrier) et E94 (attente libération Qualité)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "233",
+   "tache": "Aligneur vide",
+   "cause": "Vide de la ligne entière",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Chariot film NOK",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Nettoyage (débris verre)",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Flacon sur plateau tunnel SGD G / Arrivée des films sur ligne a 10h25",
    "type": "libre"
   }
  ]
