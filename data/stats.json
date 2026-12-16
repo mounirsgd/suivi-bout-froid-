@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-16T10:13:45",
+ "derniere_maj": "2026-12-16T13:29:33",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-16"
@@ -24,14 +24,14 @@
    "233": 34,
    "235": 31,
    "232": 60,
-   "224": 38,
+   "224": 36,
    "221": 30,
    "236": 40
   },
   "T1": {
    "221": 107,
    "233": 120,
-   "235": 126,
+   "235": 124,
    "224": 117,
    "232": 146,
    "222": 125,
@@ -58,15 +58,15 @@
     "retenues": 10
    },
    "235": {
-    "total": 11,
-    "retenues": 5
+    "total": 12,
+    "retenues": 6
    },
    "232": {
     "total": 7,
     "retenues": 3
    },
    "224": {
-    "total": 18,
+    "total": 19,
     "retenues": 9
    },
    "221": {
@@ -88,8 +88,8 @@
     "retenues": 12
    },
    "235": {
-    "total": 15,
-    "retenues": 7
+    "total": 16,
+    "retenues": 8
    },
    "224": {
     "total": 26,
@@ -2680,6 +2680,13 @@
   },
   {
    "date": "2026-12-15",
+   "ligne": "224",
+   "metrique": "T0",
+   "duree_min": 30,
+   "details": []
+  },
+  {
+   "date": "2026-12-15",
    "ligne": "235",
    "metrique": "T1",
    "duree_min": 120,
@@ -2706,6 +2713,25 @@
     {
      "tache": "T1 : Duree pre-reglage",
      "texte": "Chariot film NOK | Nettoyage (débris verre) | Flacon sur plateau tunnel SGD G / Arrivée des films sur ligne a 10h25"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "235",
+   "metrique": "T0",
+   "duree_min": 40,
+   "details": []
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "235",
+   "metrique": "T1",
+   "duree_min": 105,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Réglages machines MCAL / MX4 / MULTI / ROBOT"
     }
    ]
   }
@@ -7621,6 +7647,13 @@
   {
    "date": "2026-12-15",
    "ligne": "224",
+   "tache": "Arrivee de toutes sections",
+   "cause": "Arrivée des flacons = 10h05",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-15",
+   "ligne": "224",
    "tache": "Validation de deux lots commercialisables",
    "cause": "Lots bloqués M51 (numéro à retrier) et E94 (attente libération Qualité)",
    "type": "libre"
@@ -7686,6 +7719,27 @@
    "ligne": "233",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Flacon sur plateau tunnel SGD G / Arrivée des films sur ligne a 10h25",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "233",
+   "tache": "Arrivee de toutes sections",
+   "cause": "Top Qualité retardé",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "233",
+   "tache": "Arrivee de toutes sections",
+   "cause": "20 mn calcin qualité",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-16",
+   "ligne": "235",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Réglages machines MCAL / MX4 / MULTI / ROBOT",
    "type": "libre"
   }
  ]
