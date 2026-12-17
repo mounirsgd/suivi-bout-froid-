@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-17T11:37:44",
+ "derniere_maj": "2026-12-17T16:18:51",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-17"
@@ -7808,6 +7808,13 @@
    "ligne": "224",
    "tache": "Top qualite",
    "cause": "34mn de calcin qualité",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
+   "tache": "Montee en regime",
+   "cause": "80% entrée ligne et 40% sortie ligne du aux rejets systematiques",
    "type": "libre"
   },
   {
