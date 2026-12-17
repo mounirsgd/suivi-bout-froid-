@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-17T03:20:41",
+ "derniere_maj": "2026-12-17T08:28:29",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-17"
@@ -7740,6 +7740,27 @@
    "ligne": "235",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Réglages machines MCAL / MX4 / MULTI / ROBOT",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
+   "tache": "Aligneur vide",
+   "cause": "Vide de la ligne entière",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Matériel NOK",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "2 vis d introduction pas bonne",
    "type": "libre"
   }
  ]
