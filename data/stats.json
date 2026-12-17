@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-17T08:28:29",
+ "derniere_maj": "2026-12-17T11:37:44",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-17"
@@ -92,7 +92,7 @@
     "retenues": 8
    },
    "224": {
-    "total": 26,
+    "total": 27,
     "retenues": 13
    },
    "232": {
@@ -2732,6 +2732,18 @@
     {
      "tache": "T1 : Duree pre-reglage",
      "texte": "Réglages machines MCAL / MX4 / MULTI / ROBOT"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
+   "metrique": "T1",
+   "duree_min": 145,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Matériel NOK | 2 vis d introduction pas bonne"
     }
    ]
   }
@@ -7695,6 +7707,13 @@
   },
   {
    "date": "2026-12-16",
+   "ligne": "222",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués E93 (attente contrôle PDS)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-16",
    "ligne": "233",
    "tache": "Aligneur vide",
    "cause": "Vide de la ligne entière",
@@ -7737,6 +7756,13 @@
   },
   {
    "date": "2026-12-16",
+   "ligne": "233",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués M51 (mini corps > 6 moules) et E93 (attente contrôle PDS)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-16",
    "ligne": "235",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Réglages machines MCAL / MX4 / MULTI / ROBOT",
@@ -7761,6 +7787,34 @@
    "ligne": "224",
    "tache": "T1 : Duree pre-reglage",
    "cause": "2 vis d introduction pas bonne",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
+   "tache": "Arrivee deux sections controlables",
+   "cause": "Recuit NOK",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
+   "tache": "Arrivee deux sections controlables",
+   "cause": "Recuit OK a 10h50",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
+   "tache": "Top qualite",
+   "cause": "34mn de calcin qualité",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
+   "tache": "Top emballage",
+   "cause": "Machine packs en panne à 11h30 (à suivre)",
    "type": "libre"
   }
  ]
