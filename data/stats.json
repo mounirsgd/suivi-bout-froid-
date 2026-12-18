@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-18T02:30:53",
+ "derniere_maj": "2026-12-18T08:19:12",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-18"
@@ -7822,6 +7822,20 @@
    "ligne": "224",
    "tache": "Top emballage",
    "cause": "Machine packs en panne à 11h30 (à suivre)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "tache": "Aligneur vide",
+   "cause": "Vide de la ligne entière",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Matériel identique sur Mpci et SGD",
    "type": "libre"
   }
  ]
