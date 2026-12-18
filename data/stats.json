@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-18T11:13:56",
+ "derniere_maj": "2026-12-18T16:05:23",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-18"
@@ -126,7 +126,7 @@
     "retenues": 1
    },
    "224": {
-    "total": 4,
+    "total": 5,
     "retenues": 2
    },
    "221": {
@@ -2748,10 +2748,46 @@
    ]
   },
   {
+   "date": "2026-12-17",
+   "ligne": "224",
+   "metrique": "T2",
+   "duree_min": 582,
+   "details": [
+    {
+     "tache": "Aligneur vide",
+     "texte": "Vide de la ligne entière"
+    },
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Matériel NOK | 2 vis d introduction pas bonne"
+    },
+    {
+     "tache": "Arrivee deux sections controlables",
+     "texte": "Recuit NOK | Recuit OK a 10h50"
+    },
+    {
+     "tache": "Top qualite",
+     "texte": "34mn de calcin qualité"
+    },
+    {
+     "tache": "Montee en regime",
+     "texte": "80% entrée ligne et 40% sortie ligne du aux rejets systematiques"
+    },
+    {
+     "tache": "Premier lot sorti",
+     "texte": "Lot bloqué M82 (7 moules avec arrachements bagues + packs troués)"
+    },
+    {
+     "tache": "Top emballage",
+     "texte": "Machine packs en panne à 11h30 (à suivre)"
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "ligne": "221",
    "metrique": "T0",
-   "duree_min": 35,
+   "duree_min": 48,
    "details": []
   }
  ],
@@ -7827,6 +7863,13 @@
   {
    "date": "2026-12-17",
    "ligne": "224",
+   "tache": "Premier lot sorti",
+   "cause": "Lot bloqué M82 (7 moules avec arrachements bagues + packs troués)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-17",
+   "ligne": "224",
    "tache": "Top emballage",
    "cause": "Machine packs en panne à 11h30 (à suivre)",
    "type": "libre"
@@ -7847,10 +7890,17 @@
   },
   {
    "date": "2026-12-18",
-   "ligne": "222",
-   "tache": "Aligneur vide",
-   "cause": "Vide de la ligne entière",
-   "type": "motif"
+   "ligne": "221",
+   "tache": "Top qualite",
+   "cause": "50mn de calcin qualité",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "221",
+   "tache": "Montee en regime",
+   "cause": "Brin non équilibré sur les symplex 14% d'écart",
+   "type": "libre"
   },
   {
    "date": "2026-12-18",
@@ -7864,6 +7914,13 @@
    "ligne": "222",
    "tache": "Top qualite",
    "cause": "30mn de calcin qualité / 9 numéros en casse (Rac fd , moule decale , épaule def)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "tache": "Montee en regime",
+   "cause": "Brin non équilibré , 10% d'écart entre les vidéos et 5% entre les Mpci",
    "type": "libre"
   }
  ]
