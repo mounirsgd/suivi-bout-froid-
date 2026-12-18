@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-18T08:19:12",
+ "derniere_maj": "2026-12-18T11:13:56",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-18"
@@ -70,7 +70,7 @@
     "retenues": 9
    },
    "221": {
-    "total": 4,
+    "total": 5,
     "retenues": 2
    },
    "236": {
@@ -2746,6 +2746,13 @@
      "texte": "Matériel NOK | 2 vis d introduction pas bonne"
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "221",
+   "metrique": "T0",
+   "duree_min": 35,
+   "details": []
   }
  ],
  "causes": [
@@ -7826,6 +7833,20 @@
   },
   {
    "date": "2026-12-18",
+   "ligne": "221",
+   "tache": "Aligneur vide",
+   "cause": "Vide de la ligne entière",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "221",
+   "tache": "Arrivee deux sections controlables",
+   "cause": "Pas d envoie des 2 sections , direct arche complet",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-18",
    "ligne": "222",
    "tache": "Aligneur vide",
    "cause": "Vide de la ligne entière",
@@ -7835,7 +7856,14 @@
    "date": "2026-12-18",
    "ligne": "222",
    "tache": "T1 : Duree pre-reglage",
-   "cause": "Matériel identique sur Mpci et SGD",
+   "cause": "Pas de changement de materiel sur Mpci et SGD",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "tache": "Top qualite",
+   "cause": "30mn de calcin qualité / 9 numéros en casse (Rac fd , moule decale , épaule def)",
    "type": "libre"
   }
  ]
