@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-21T08:57:28",
+ "derniere_maj": "2026-12-21T12:54:12",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-21"
@@ -23,13 +23,13 @@
    "222": 35,
    "233": 34,
    "235": 31,
-   "232": 60,
+   "232": 52,
    "224": 36,
-   "221": 30,
+   "221": 32,
    "236": 40
   },
   "T1": {
-   "221": 107,
+   "221": 109,
    "233": 120,
    "235": 124,
    "224": 117,
@@ -43,7 +43,7 @@
    "222": 355,
    "235": 466,
    "224": 230,
-   "221": 297,
+   "221": 197,
    "236": 234
   }
  },
@@ -62,16 +62,16 @@
     "retenues": 6
    },
    "232": {
-    "total": 7,
-    "retenues": 3
+    "total": 8,
+    "retenues": 4
    },
    "224": {
     "total": 19,
     "retenues": 9
    },
    "221": {
-    "total": 5,
-    "retenues": 2
+    "total": 6,
+    "retenues": 3
    },
    "236": {
     "total": 7,
@@ -80,8 +80,8 @@
   },
   "T1": {
    "221": {
-    "total": 7,
-    "retenues": 3
+    "total": 8,
+    "retenues": 4
    },
    "233": {
     "total": 25,
@@ -130,7 +130,7 @@
     "retenues": 2
    },
    "221": {
-    "total": 1,
+    "total": 2,
     "retenues": 1
    },
    "236": {
@@ -2788,6 +2788,56 @@
    "ligne": "221",
    "metrique": "T0",
    "duree_min": 48,
+   "details": []
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "221",
+   "metrique": "T2",
+   "duree_min": 197,
+   "details": [
+    {
+     "tache": "Aligneur vide",
+     "texte": "Vide de la ligne entière"
+    },
+    {
+     "tache": "Arrivee deux sections controlables",
+     "texte": "Pas d envoie des 2 sections , direct arche complet"
+    },
+    {
+     "tache": "Top qualite",
+     "texte": "50mn de calcin qualité"
+    },
+    {
+     "tache": "Montee en regime",
+     "texte": "Brin non équilibré sur les symplex 14% d'écart"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "metrique": "T0",
+   "duree_min": 35,
+   "details": [
+    {
+     "tache": "T0 : Nettoyage de ligne",
+     "texte": "Info noté sur le silc mais bien sur le cahier"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "metrique": "T1",
+   "duree_min": 115,
+   "details": []
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "232",
+   "metrique": "T0",
+   "duree_min": 30,
    "details": []
   }
  ],
@@ -7921,6 +7971,62 @@
    "ligne": "222",
    "tache": "Montee en regime",
    "cause": "Brin non équilibré , 10% d'écart entre les vidéos et 5% entre les Mpci",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "tache": "Premier lot sorti",
+   "cause": "Lot bloqué",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "tache": "Premier lot sorti",
+   "cause": "Attente contrôle PDS",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-18",
+   "ligne": "222",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués E93 (attente contrôle PDS) + M80 (palette recyclée)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "tache": "Aligneur vide",
+   "cause": "Arrêt machine pour manque de personnel BF",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "tache": "T0 : Nettoyage de ligne",
+   "cause": "Info noté sur le silc mais bien sur le cahier",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "tache": "Top qualite",
+   "cause": "Avants en éjection pour griffures / Problème gravures fonds (attente décision qualité)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "tache": "Montee en regime",
+   "cause": "Nombreux défaut a 14h00. 15 numéros toujours en casse",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "232",
+   "tache": "Arrivee de toutes sections",
+   "cause": "Recuit mauvais (calcin 10h20 > 11h00)",
    "type": "libre"
   }
  ]
