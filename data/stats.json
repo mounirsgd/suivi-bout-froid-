@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-21T12:54:12",
+ "derniere_maj": "2026-12-21T19:41:48",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-21"
@@ -8019,7 +8019,7 @@
    "date": "2026-12-21",
    "ligne": "221",
    "tache": "Montee en regime",
-   "cause": "Nombreux défaut a 14h00. 15 numéros toujours en casse",
+   "cause": "Nombreux défaut a 14h00. 15 numéros toujours en casse . Brin equilibre a 15h avec 17 numéros en casse",
    "type": "libre"
   },
   {
