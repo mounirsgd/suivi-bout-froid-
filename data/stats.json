@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-22T12:37:16",
+ "derniere_maj": "2026-12-22T17:25:56",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-22"
@@ -30,7 +30,7 @@
   },
   "T1": {
    "221": 109,
-   "233": 120,
+   "233": 121,
    "235": 124,
    "224": 117,
    "232": 146,
@@ -84,11 +84,11 @@
     "retenues": 4
    },
    "233": {
-    "total": 25,
-    "retenues": 12
+    "total": 26,
+    "retenues": 13
    },
    "235": {
-    "total": 16,
+    "total": 17,
     "retenues": 8
    },
    "224": {
@@ -2856,10 +2856,34 @@
   },
   {
    "date": "2026-12-22",
+   "ligne": "233",
+   "metrique": "T1",
+   "duree_min": 155,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Matériel NOK | Chariot film NOK | Manque de personnel | Manque 4 galets sur M.4 G et 16 galets HS . Manque les deux vérins SGD (100 en place au lieu de 50)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
    "ligne": "235",
    "metrique": "T0",
    "duree_min": 30,
    "details": []
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "metrique": "T1",
+   "duree_min": 140,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Matériel NOK | Manque de personnel | Portion CO D a l envers"
+    }
+   ]
   }
  ],
  "causes": [
@@ -8131,6 +8155,13 @@
    "date": "2026-12-22",
    "ligne": "233",
    "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
    "cause": "Manque 4 galets sur M.4 G et 16 galets HS . Manque les deux vérins SGD (100 en place au lieu de 50)",
    "type": "libre"
   },
@@ -8143,13 +8174,6 @@
   },
   {
    "date": "2026-12-22",
-   "ligne": "233",
-   "tache": "Arrivee deux sections controlables",
-   "cause": "Manque 1 brin video a régler",
-   "type": "libre"
-  },
-  {
-   "date": "2026-12-22",
    "ligne": "235",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Matériel NOK",
@@ -8159,7 +8183,21 @@
    "date": "2026-12-22",
    "ligne": "235",
    "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "tache": "T1 : Duree pre-reglage",
    "cause": "Portion CO D a l envers",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "tache": "Montee en regime",
+   "cause": "10 numeros en casse au top qualité",
    "type": "libre"
   }
  ]
