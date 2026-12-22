@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-22T08:56:59",
+ "derniere_maj": "2026-12-22T12:37:16",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-22"
@@ -20,8 +20,8 @@
  ],
  "targets": {
   "T0": {
-   "222": 35,
-   "233": 34,
+   "222": 34,
+   "233": 35,
    "235": 30,
    "232": 52,
    "224": 36,
@@ -50,12 +50,12 @@
  "effectifs": {
   "T0": {
    "222": {
-    "total": 15,
-    "retenues": 7
+    "total": 16,
+    "retenues": 8
    },
    "233": {
-    "total": 21,
-    "retenues": 10
+    "total": 22,
+    "retenues": 11
    },
    "235": {
     "total": 13,
@@ -2838,6 +2838,20 @@
    "ligne": "232",
    "metrique": "T0",
    "duree_min": 30,
+   "details": []
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "222",
+   "metrique": "T0",
+   "duree_min": 30,
+   "details": []
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "233",
+   "metrique": "T0",
+   "duree_min": 40,
    "details": []
   },
   {
@@ -8031,9 +8045,107 @@
   },
   {
    "date": "2026-12-21",
+   "ligne": "221",
+   "tache": "Premier lot sorti",
+   "cause": "Lot bloqué",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "tache": "Premier lot sorti",
+   "cause": "M13 (Pal 1 à casser / défauts verre)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "221",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "E91 (attente contrôle labo)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-21",
    "ligne": "232",
    "tache": "Arrivee de toutes sections",
    "cause": "Recuit mauvais (calcin 10h20 > 11h00)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "232",
+   "tache": "Premiere palette sortie",
+   "cause": "232/1 : Première palette sortie = 12h32",
+   "type": "releve"
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "232",
+   "tache": "Premier lot sorti",
+   "cause": "232/1 : Premier lot sorti = 15h20",
+   "type": "releve"
+  },
+  {
+   "date": "2026-12-21",
+   "ligne": "232",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "232/1 : 2 lots livrables = 17h26",
+   "type": "releve"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "222",
+   "tache": "Arrivee de toutes sections",
+   "cause": "Recuit OK à 09h00",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "222",
+   "tache": "Premier lot sorti",
+   "cause": "Lot bloqué",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "222",
+   "tache": "Premier lot sorti",
+   "cause": "Attente contrôle PDS",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Matériel NOK",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Chariot film NOK",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "233",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque 4 galets sur M.4 G et 16 galets HS . Manque les deux vérins SGD (100 en place au lieu de 50)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "233",
+   "tache": "Arrivee deux sections controlables",
+   "cause": "Réglage équipement BF",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "233",
+   "tache": "Arrivee deux sections controlables",
+   "cause": "Manque 1 brin video a régler",
    "type": "libre"
   },
   {
