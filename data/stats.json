@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-22T03:59:10",
+ "derniere_maj": "2026-12-22T08:56:59",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-22"
@@ -22,7 +22,7 @@
   "T0": {
    "222": 35,
    "233": 34,
-   "235": 31,
+   "235": 30,
    "232": 52,
    "224": 36,
    "221": 32,
@@ -58,7 +58,7 @@
     "retenues": 10
    },
    "235": {
-    "total": 12,
+    "total": 13,
     "retenues": 6
    },
    "232": {
@@ -2836,6 +2836,13 @@
   {
    "date": "2026-12-21",
    "ligne": "232",
+   "metrique": "T0",
+   "duree_min": 30,
+   "details": []
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
    "metrique": "T0",
    "duree_min": 30,
    "details": []
@@ -8027,6 +8034,20 @@
    "ligne": "232",
    "tache": "Arrivee de toutes sections",
    "cause": "Recuit mauvais (calcin 10h20 > 11h00)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Matériel NOK",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Portion CO D a l envers",
    "type": "libre"
   }
  ]
