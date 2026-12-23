@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-23T03:26:03",
+ "derniere_maj": "2026-12-23T08:49:18",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-23"
@@ -50,7 +50,7 @@
  "effectifs": {
   "T0": {
    "222": {
-    "total": 16,
+    "total": 17,
     "retenues": 8
    },
    "233": {
@@ -2884,6 +2884,13 @@
      "texte": "Matériel NOK | Manque de personnel | Portion CO D a l envers"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "ligne": "222",
+   "metrique": "T0",
+   "duree_min": 55,
+   "details": []
   }
  ],
  "causes": [
@@ -8139,6 +8146,13 @@
   },
   {
    "date": "2026-12-22",
+   "ligne": "222",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués E93 (attente contrôle PDS)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-22",
    "ligne": "233",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Matériel NOK",
@@ -8174,6 +8188,20 @@
   },
   {
    "date": "2026-12-22",
+   "ligne": "233",
+   "tache": "Premier lot sorti",
+   "cause": "Lot bloqué",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "233",
+   "tache": "Premier lot sorti",
+   "cause": "E94 (Attente libération Qualité)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-22",
    "ligne": "235",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Matériel NOK",
@@ -8198,6 +8226,27 @@
    "ligne": "235",
    "tache": "Montee en regime",
    "cause": "10 numeros en casse au top qualité",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "tache": "Premier lot sorti",
+   "cause": "Lot bloqué",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "tache": "Premier lot sorti",
+   "cause": "M51 (6 moules avec arrachement bague)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-22",
+   "ligne": "235",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués en M51 (à retrier) défauts verre",
    "type": "libre"
   }
  ]
