@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-23T12:14:08",
+ "derniere_maj": "2026-12-23T17:04:13",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-23"
@@ -8268,6 +8268,13 @@
    "ligne": "222",
    "tache": "Top qualite",
    "cause": "5 numéros en casse",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-23",
+   "ligne": "222",
+   "tache": "Montee en regime",
+   "cause": "supprimer 1 témoin multi fd (bouillon dans gravure) / supprimer 1 temoin corps (col pince) -> mis en témoin CO",
    "type": "libre"
   }
  ]
