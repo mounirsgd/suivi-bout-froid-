@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-23T08:49:18",
+ "derniere_maj": "2026-12-23T12:14:08",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-23"
@@ -34,7 +34,7 @@
    "235": 124,
    "224": 117,
    "232": 146,
-   "222": 125,
+   "222": 127,
    "236": 118
   },
   "T2": {
@@ -100,8 +100,8 @@
     "retenues": 4
    },
    "222": {
-    "total": 13,
-    "retenues": 6
+    "total": 14,
+    "retenues": 7
    },
    "236": {
     "total": 7,
@@ -2890,6 +2890,13 @@
    "ligne": "222",
    "metrique": "T0",
    "duree_min": 55,
+   "details": []
+  },
+  {
+   "date": "2026-12-23",
+   "ligne": "222",
+   "metrique": "T1",
+   "duree_min": 140,
    "details": []
   }
  ],
@@ -8202,6 +8209,13 @@
   },
   {
    "date": "2026-12-22",
+   "ligne": "233",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lots bloqués E94 (attente libération Qualité)",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-22",
    "ligne": "235",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Matériel NOK",
@@ -8247,6 +8261,13 @@
    "ligne": "235",
    "tache": "Validation de deux lots commercialisables",
    "cause": "Lots bloqués en M51 (à retrier) défauts verre",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-23",
+   "ligne": "222",
+   "tache": "Top qualite",
+   "cause": "5 numéros en casse",
    "type": "libre"
   }
  ]
