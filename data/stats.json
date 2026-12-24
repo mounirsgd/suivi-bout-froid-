@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-24T12:22:12",
+ "derniere_maj": "2026-12-24T17:04:42",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-24"
@@ -118,8 +118,8 @@
     "retenues": 4
    },
    "222": {
-    "total": 3,
-    "retenues": 1
+    "total": 4,
+    "retenues": 2
    },
    "235": {
     "total": 1,
@@ -2898,6 +2898,22 @@
    "metrique": "T1",
    "duree_min": 140,
    "details": []
+  },
+  {
+   "date": "2026-12-23",
+   "ligne": "222",
+   "metrique": "T2",
+   "duree_min": 608,
+   "details": [
+    {
+     "tache": "Top qualite",
+     "texte": "5 numéros en casse"
+    },
+    {
+     "tache": "Montee en regime",
+     "texte": "supprimer 1 témoin multi fd (bouillon dans gravure) / supprimer 1 temoin corps (col pince) -> mis en témoin CO"
+    }
+   ]
   },
   {
    "date": "2026-12-24",
@@ -8315,6 +8331,13 @@
    "ligne": "221",
    "tache": "Top qualite",
    "cause": "Calcin qualité 115mn / 5 numeros en casse",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "tache": "Montee en regime",
+   "cause": "13h45 mise en casse de l arche . Chgt de série de moule au BC . 13h45 -> 16 numeros en casse",
    "type": "libre"
   }
  ]
