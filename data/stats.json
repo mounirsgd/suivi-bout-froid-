@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-24T03:30:02",
+ "derniere_maj": "2026-12-24T08:53:32",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-24"
@@ -70,7 +70,7 @@
     "retenues": 9
    },
    "221": {
-    "total": 6,
+    "total": 7,
     "retenues": 3
    },
    "236": {
@@ -80,7 +80,7 @@
   },
   "T1": {
    "221": {
-    "total": 8,
+    "total": 9,
     "retenues": 4
    },
    "233": {
@@ -2898,6 +2898,25 @@
    "metrique": "T1",
    "duree_min": 140,
    "details": []
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "metrique": "T0",
+   "duree_min": 45,
+   "details": []
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "metrique": "T1",
+   "duree_min": 120,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel"
+    }
+   ]
   }
  ],
  "causes": [
@@ -8276,6 +8295,13 @@
    "tache": "Montee en regime",
    "cause": "supprimer 1 témoin multi fd (bouillon dans gravure) / supprimer 1 temoin corps (col pince) -> mis en témoin CO",
    "type": "libre"
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
   }
  ]
 }
