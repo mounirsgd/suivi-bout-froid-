@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-24T08:53:32",
+ "derniere_maj": "2026-12-24T12:22:12",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-24"
@@ -8302,6 +8302,20 @@
    "tache": "T1 : Duree pre-reglage",
    "cause": "Manque de personnel",
    "type": "motif"
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "tache": "Arrivee deux sections controlables",
+   "cause": "Directement arche entière",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-24",
+   "ligne": "221",
+   "tache": "Top qualite",
+   "cause": "Calcin qualité 115mn / 5 numeros en casse",
+   "type": "libre"
   }
  ]
 }
