@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-28T14:09:07",
+ "derniere_maj": "2026-12-28T20:38:57",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-28"
@@ -8378,6 +8378,13 @@
    "ligne": "235",
    "tache": "Arrivee deux sections controlables",
    "cause": "Bague gonflée Nok sur calibrage machine(gabarit plastique) mise en place procédure gabarit manuel",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-28",
+   "ligne": "235",
+   "tache": "Montee en regime",
+   "cause": "7 numéro en casse",
    "type": "libre"
   }
  ]
