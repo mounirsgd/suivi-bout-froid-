@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-29T04:44:23",
+ "derniere_maj": "2026-12-29T09:39:02",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-29"
@@ -32,7 +32,7 @@
    "221": 109,
    "233": 121,
    "235": 122,
-   "224": 117,
+   "224": 119,
    "232": 146,
    "222": 127,
    "236": 118
@@ -92,8 +92,8 @@
     "retenues": 9
    },
    "224": {
-    "total": 27,
-    "retenues": 13
+    "total": 28,
+    "retenues": 14
    },
    "232": {
     "total": 8,
@@ -2943,6 +2943,18 @@
     {
      "tache": "T1 : Duree pre-reglage",
      "texte": "Manque de personnel | Matériel NOK | Butée tunnel SGD nok, flacons ancienne fab sous sgd"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ligne": "224",
+   "metrique": "T1",
+   "duree_min": 180,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel"
     }
    ]
   }
@@ -8386,6 +8398,13 @@
    "tache": "Montee en regime",
    "cause": "7 numéro en casse",
    "type": "libre"
+  },
+  {
+   "date": "2026-12-29",
+   "ligne": "224",
+   "tache": "Aligneur vide",
+   "cause": "Manque de personnel",
+   "type": "motif"
   }
  ]
 }
