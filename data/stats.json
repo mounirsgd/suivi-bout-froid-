@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-30T12:45:50",
+ "derniere_maj": "2026-12-30T17:29:25",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-30"
@@ -8642,6 +8642,20 @@
    "ligne": "221",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Renfort équipes x2, manque matériels COD",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
+   "tache": "Montee en regime",
+   "cause": "Problème réglage",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
+   "tache": "Montee en regime",
+   "cause": "Reprise réglages",
    "type": "libre"
   },
   {
