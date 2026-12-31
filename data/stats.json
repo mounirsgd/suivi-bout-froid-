@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-31T03:45:09",
+ "derniere_maj": "2026-12-31T09:28:20",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-31"
@@ -22,7 +22,7 @@
   "T0": {
    "222": 34,
    "233": 35,
-   "235": 30,
+   "235": 31,
    "232": 52,
    "224": 36,
    "221": 32,
@@ -58,8 +58,8 @@
     "retenues": 11
    },
    "235": {
-    "total": 13,
-    "retenues": 6
+    "total": 14,
+    "retenues": 7
    },
    "232": {
     "total": 8,
@@ -130,7 +130,7 @@
     "retenues": 3
    },
    "221": {
-    "total": 2,
+    "total": 3,
     "retenues": 1
    },
    "236": {
@@ -3067,6 +3067,50 @@
     {
      "tache": "T1 : Duree pre-reglage",
      "texte": "Manque de personnel | Matériel NOK | Renfort équipes x2, manque matériels COD"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
+   "metrique": "T2",
+   "duree_min": 238,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel | Matériel NOK | Renfort équipes x2, manque matériels COD"
+    },
+    {
+     "tache": "Arrivee de toutes sections",
+     "texte": "Manque personnel pour tout suivre avec 2 demarrages"
+    },
+    {
+     "tache": "Montee en regime",
+     "texte": "Problème réglage | Reprise réglages"
+    },
+    {
+     "tache": "Premiere palette sortie",
+     "texte": "lot 1.1 Bloqué Fd enverre N14"
+    },
+    {
+     "tache": "Premier lot sorti",
+     "texte": "lot 1.1 Bloqué Fd enverre N14"
+    },
+    {
+     "tache": "Validation de deux lots commercialisables",
+     "texte": "lot 2.1 15h41\nlot 3.1 16h40"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "metrique": "T0",
+   "duree_min": 60,
+   "details": [
+    {
+     "tache": "T0 : Nettoyage de ligne",
+     "texte": "Manque de personnel"
     }
    ]
   }
@@ -8647,6 +8691,13 @@
   {
    "date": "2026-12-30",
    "ligne": "221",
+   "tache": "Arrivee de toutes sections",
+   "cause": "Manque personnel pour tout suivre avec 2 demarrages",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
    "tache": "Montee en regime",
    "cause": "Problème réglage",
    "type": "motif"
@@ -8660,8 +8711,22 @@
   },
   {
    "date": "2026-12-30",
+   "ligne": "221",
+   "tache": "Premiere palette sortie",
+   "cause": "lot 1.1 Bloqué Fd enverre N14",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "221",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "lot 2.1 15h41\nlot 3.1 16h40",
+   "type": "releve"
+  },
+  {
+   "date": "2026-12-30",
    "ligne": "235",
-   "tache": "T1 : Duree pre-reglage",
+   "tache": "T0 : Nettoyage de ligne",
    "cause": "Manque de personnel",
    "type": "motif"
   },
@@ -8684,6 +8749,41 @@
    "ligne": "235",
    "tache": "Montee en regime",
    "cause": "Bug comptage atlas COD",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "tache": "Premier lot sorti",
+   "cause": "Lot bloqué",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "tache": "Premier lot sorti",
+   "cause": "Pb packaging mauvaise indice montée sur SGD + DSC N3",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-30",
+   "ligne": "235",
+   "tache": "Validation de deux lots commercialisables",
+   "cause": "Lot 5 et Lot 6 conforme",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Manque de personnel",
+   "type": "motif"
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
+   "tache": "T1 : Duree pre-reglage",
+   "cause": "Cellule table d'accumulation arraché,",
    "type": "libre"
   }
  ]
