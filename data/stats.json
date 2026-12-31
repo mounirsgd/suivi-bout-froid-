@@ -1,5 +1,5 @@
 {
- "derniere_maj": "2026-12-31T09:28:20",
+ "derniere_maj": "2026-12-31T13:00:50",
  "periode_target": {
   "debut": "2026-06-01",
   "fin": "2026-12-31"
@@ -92,7 +92,7 @@
     "retenues": 9
    },
    "224": {
-    "total": 28,
+    "total": 29,
     "retenues": 14
    },
    "232": {
@@ -3111,6 +3111,18 @@
     {
      "tache": "T0 : Nettoyage de ligne",
      "texte": "Manque de personnel"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
+   "metrique": "T1",
+   "duree_min": 180,
+   "details": [
+    {
+     "tache": "T1 : Duree pre-reglage",
+     "texte": "Manque de personnel | Cellule table d'accumulation arraché,"
     }
    ]
   }
@@ -8784,6 +8796,13 @@
    "ligne": "224",
    "tache": "T1 : Duree pre-reglage",
    "cause": "Cellule table d'accumulation arraché,",
+   "type": "libre"
+  },
+  {
+   "date": "2026-12-31",
+   "ligne": "224",
+   "tache": "Montee en regime",
+   "cause": "Problème impression pack",
    "type": "libre"
   }
  ]
